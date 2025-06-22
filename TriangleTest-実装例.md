@@ -1,5 +1,5 @@
 
-# TriangleTest 実装例
+# TriangleTest 実装コード
 
 Triangle クラスのテストケースとして、基本的な実行を記述すると次のようになります。
 
