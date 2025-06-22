@@ -8,10 +8,6 @@
 ```
 	public static Type getType(int a, int b, int c) {
 		// 注意！ この実装は不完全です。
-		if (a + b <= c || b + c <= a || c + a <= b) {
-			return Type.Invalid;
-		}
-		
 		if (a==b && b==c) {
 			return Type.Equilateral;
 		} else if (a==b || b==c || c==a) {
