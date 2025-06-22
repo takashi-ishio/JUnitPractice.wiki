@@ -1,7 +1,7 @@
 
-# PrimeNumbers
+# PrimeNumbers.isPrime の実装例
 
-## isPrime のバグのある実装例1
+## バグのある実装例1
 
 リポジトリに元々含まれているコードと同一です。
 
@@ -18,7 +18,7 @@
 	}
 ```
 
-## isPrime のバグのある実装例2
+## バグのある実装例2
 
 ```
 	public static boolean isPrime(int n) {
@@ -35,9 +35,8 @@
 	}
 ```
 
-## isPrime の実装例
+## テストを通過する実装例
 
-テストを通過するはずの実装です。
 
 ```
 	public static boolean isPrime(int n) {
