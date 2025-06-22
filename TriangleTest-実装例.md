@@ -62,6 +62,10 @@ public class TriangleTest {
 		Assertions.assertEquals(Type.Invalid, Triangle.getType(1, 2, 5));
 		Assertions.assertEquals(Type.Invalid, Triangle.getType(2, 5, 1));
 		Assertions.assertEquals(Type.Invalid, Triangle.getType(5, 1, 2));
+
+		Assertions.assertEquals(Type.Invalid, Triangle.getType(-3, -4, -5));
+		Assertions.assertEquals(Type.Invalid, Triangle.getType(-4, -5, -3));
+		Assertions.assertEquals(Type.Invalid, Triangle.getType(-5, -3, -4));
 	}
 	
 }
